@@ -24,11 +24,15 @@ def merge_sort(lista):
             k += 1
 
         while j < len(derecha):
+            
             lista[k] = derecha[j]
             j += 1
             k += 1
 numero = [int(x) for x in input("ingresa los numeros separados por espacio: ").split()]
 merge_sort(numero)
 print("Lista ordenada: ",numero)
+
+#Lizette Vázquez Cortes 
+    
                 
         
