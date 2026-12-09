@@ -12,3 +12,6 @@ if buscar in alumnos:
     print("alumno encontrado: ",buscar)
 else:
     print("alumno no encontrado")
+
+#Lizette Vázquez Cortes 
+    
