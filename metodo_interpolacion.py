@@ -17,3 +17,6 @@ while inicio <= fin and buscar >=numeros[inicio] and buscar <= numeros[fin]:
         fin = pos - 1
 else:
     print("Numero no encontrado")
+
+#Lizette Vázquez Cortes 
+    
