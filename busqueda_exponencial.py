@@ -26,4 +26,6 @@ if indice != -1:
      print("Numero encontrado en el indice: ",indice)
 else:
     print("Numero no encontrado")
+
+#Lizette Vázquez Cortes 
     
