@@ -10,3 +10,6 @@ for i in range(1,len(numeros)):
         
     numeros[j + 1]=actual
 print("lista ordenada: ",numeros)
+
+#Lizette Vázquez Cortes 
+    
