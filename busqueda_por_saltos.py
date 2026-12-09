@@ -21,4 +21,6 @@ for i in range(inicio,min(fin,n)):
         break
 else:
     print("Numero no encontrado")
+
+#Lizette Vázquez Cortes 
     
