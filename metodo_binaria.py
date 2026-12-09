@@ -18,3 +18,6 @@ while inicio <= fin:
         inicio = medio + 1
 if encontrado == False:
      print("Numero no encontrado")
+
+#Lizette Vázquez Cortes 
+    
