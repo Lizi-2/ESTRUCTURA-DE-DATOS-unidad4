@@ -11,3 +11,5 @@ for i in range(len(numeros)):
     numeros[menor]= aux
 
 print("lista ordenada: ",numeros)
+#Lizette Vázquez Cortes 
+    
