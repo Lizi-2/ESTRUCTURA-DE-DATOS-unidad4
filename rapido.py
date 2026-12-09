@@ -18,3 +18,5 @@ def quicksort(lista, inicio,fin):
 numeros =  [int(x) for x in input("ingresa los numeros separados por espacio: ").split()]
 quicksort(numeros,0,len(numeros)-1)
 print("lista ordenada: ",numeros)
+#Lizette Vázquez Cortes 
+    
