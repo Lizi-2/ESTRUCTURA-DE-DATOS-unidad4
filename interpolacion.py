@@ -22,3 +22,6 @@ while inicio<= fin and busca >= palabra[inicio] and busca <= palabra [fin]:
         fin = pos -1
 else:
     print("palabra no encontrada")
+
+#Lizette Vázquez Cortes 
+    
