@@ -1,0 +1,86 @@
+Tipos de frutas
+
+🍊 Cítricos
+
+Naranja
+
+Limón
+
+Mandarina
+
+Toronja 
+
+Lima
+
+🥭 Tropicales y Exóticas
+Mango
+
+Piña
+
+Plátano 
+
+Papaya
+
+Aguacate
+
+Coco
+
+Guayaba
+
+Maracuyá 
+
+Kiwi
+
+Pitahaya 
+
+Guanábana
+
+Tamarindo
+
+Mamey
+
+Zapote
+
+🍓 Frutos Rojos y del Bosque
+
+Fresa
+
+Frambuesa
+
+Mora / Zarzamora
+
+Arándano 
+
+Cereza
+
+🍎 De Pepita y Hueso 
+
+Manzana
+
+Pera
+
+Durazno 
+
+Ciruela
+
+Chabacano 
+
+Nectarina
+
+🍉 De Enredadera y Rastreras
+
+Sandía
+
+Melón
+
+Uva
+
+🍐 Otras frutas comunes
+
+Higo
+
+Granada
+
+Tuna
+
+Tejocote
